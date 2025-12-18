@@ -1,0 +1,291 @@
+/* Manage Books Page Styles - Netflix Theme */
+.manage-books {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 40px;
+  animation: fadeIn 0.5s ease forwards;
+  background: #141414;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.manage-books h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5rem;
+  color: #ffffff;
+}
+
+.manage-books h1::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #e50914;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+.btn-add-book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 0 auto 35px;
+  padding: 14px 35px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-add-book::before {
+  content: '+';
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.btn-add-book:hover {
+  background: #ff0a16;
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.4);
+}
+
+.book-form {
+  background: #1f1f1f;
+  padding: 35px;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  margin-bottom: 35px;
+  border: 1px solid #333333;
+  animation: slideDown 0.4s ease;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.book-form h2 {
+  margin-bottom: 28px;
+  color: #ffffff;
+  font-size: 1.5rem;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.book-form h2::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #e50914;
+  border-radius: 2px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #b3b3b3;
+  font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 14px 18px;
+  border: 1px solid #404040;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  background: #333333;
+  color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #e50914;
+  background: #404040;
+  box-shadow: 0 0 0 2px rgba(229, 9, 20, 0.3);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.btn-save {
+  padding: 14px 35px;
+  background: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-save:hover {
+  background: #ff0a16;
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.4);
+}
+
+.books-table {
+  background: #1f1f1f;
+  border-radius: 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  overflow: hidden;
+  border: 1px solid #333333;
+}
+
+.books-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.books-table thead {
+  background: #2a2a2a;
+  border-bottom: 2px solid #333333;
+}
+
+.books-table th {
+  padding: 18px;
+  text-align: left;
+  font-weight: 600;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.books-table td {
+  padding: 18px;
+  border-bottom: 1px solid #333333;
+  color: #ffffff;
+}
+
+.books-table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.books-table tbody tr:hover {
+  background: rgba(229, 9, 20, 0.05);
+}
+
+.status {
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.status.available {
+  background: rgba(70, 211, 105, 0.15);
+  color: #46d369;
+  border: 1px solid rgba(70, 211, 105, 0.3);
+}
+
+.status.borrowed {
+  background: rgba(245, 197, 24, 0.15);
+  color: #f5c518;
+  border: 1px solid rgba(245, 197, 24, 0.3);
+}
+
+.status.reserved {
+  background: rgba(229, 9, 20, 0.15);
+  color: #e50914;
+  border: 1px solid rgba(229, 9, 20, 0.3);
+}
+
+.btn-edit,
+.btn-delete {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-right: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-edit {
+  background: #333333;
+  color: #ffffff;
+  border: 1px solid #404040;
+}
+
+.btn-edit:hover {
+  background: #404040;
+  border-color: #565656;
+}
+
+.btn-delete {
+  background: #e50914;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #ff0a16;
+  box-shadow: 0 5px 15px rgba(229, 9, 20, 0.4);
+}
+
+@media (max-width: 768px) {
+  .manage-books {
+    padding: 30px 16px;
+  }
+
+  .manage-books h1 {
+    font-size: 1.8rem;
+  }
+
+  .book-form {
+    padding: 25px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .books-table {
+    font-size: 0.9rem;
+  }
+
+  .books-table th,
+  .books-table td {
+    padding: 12px;
+  }
+
+  .btn-edit,
+  .btn-delete {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+    margin-right: 5px;
+  }
+}
